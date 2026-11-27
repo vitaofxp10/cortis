@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e1013">
+<title>Fluxo · Vídeo e imagem com IA</title>
+<meta name="description" content="Crie vídeos e imagens com IA em um canvas infinito.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<aside class="rail" aria-label="Ferramentas">
+  <img src="favicon.svg" alt="Fluxo" class="logo" width="30" height="30">
+  <button id="bSkills" title="Modelos prontos" aria-label="Modelos prontos">✦</button>
+  <button id="bFit" title="Ajustar visão" aria-label="Ajustar visão">⤢</button>
+  <button id="bClear" title="Limpar canvas" aria-label="Limpar canvas">🗑</button>
+</aside>
+<main id="stage" aria-label="Canvas">
+  <div id="world"><svg id="edges" width="1" height="1"></svg><div id="nodes"></div></div>
+  <p id="hint">Escreva uma descrição abaixo e toque em Gerar. Arraste o fundo para mover e use a roda do mouse para dar zoom.</p>
+</main>
+<section id="skills" hidden aria-label="Modelos prontos"><h2>Modelos prontos</h2><div id="skillList"></div></section>
+<form class="composer" id="composer">
+  <div class="tabs" role="tablist"><button type="button" role="tab" id="tv" aria-selected="true">Vídeo</button><button type="button" role="tab" id="ti" aria-selected="false">Imagem</button></div>
+  <textarea id="prompt" rows="2" placeholder="Descreva a cena, o movimento e o estilo." aria-label="Descrição"></textarea>
+  <div class="opts">
+    <select id="model" aria-label="Modelo"></select>
+    <select id="ratio" aria-label="Proporção"></select>
+    <select id="res" aria-label="Resolução"></select>
+    <select id="dur" aria-label="Duração"></select>
+    <span id="fee" class="fee"></span>
+    <button class="go" id="go">Gerar</button>
+  </div>
+</form>
+<script src="app.js"></script>
+</body></html>
